@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lonsae//Our Chapter//EN
+BEGIN:VEVENT
+UID:our-chapter-2026-12-24@lonsae.com
+DTSTAMP:20261216T000000Z
+DTSTART:20261224T113000Z
+SUMMARY:Our Chapter by Lonsae: Conversations on menopause
+LOCATION:T-Hub\, Hyderabad
+DESCRIPTION:Registrations 5 PM. Event 6 PM. Confirmed RSVP required.
+URL:https://www.lonsae.com/our-chapter/rsvp
+END:VEVENT
+END:VCALENDAR
